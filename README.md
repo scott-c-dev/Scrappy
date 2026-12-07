@@ -2,7 +2,9 @@
 
 > **Scrappy doesn't tell you what you can cook — it tells you what you can eat tonight using the rotting stuff in your fridge.**
 
-[![Watch the 1-minute Scrappy demo](https://img.youtube.com/vi/rEHlb55thxE/hqdefault.jpg)](https://www.youtube.com/watch?v=rEHlb55thxE)
+[![Watch the 1-minute Scrappy demo](https://img.youtube.com/vi/rEHlb55thxE/maxresdefault.jpg)](https://www.youtube.com/watch?v=rEHlb55thxE)
+
+▶ [Watch the 1-minute demo on YouTube](https://www.youtube.com/watch?v=rEHlb55thxE)
 
 Say what's in your fridge. Scrappy designs a couple of dishes
 **around the ingredients that are about to spoil**, using **only what you already
